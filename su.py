@@ -123,7 +123,7 @@ Made by @Atinnn_00
 def main():
     load_users()
 
-    app = ApplicationBuilder().token("6921680287:AAEL2ojcHgaUpOd5Gtq0R6XBtYEEiJW7pd0").build()
+    app = ApplicationBuilder().token("8271388990:AAEkq1gfMoFXvVftA-SJAb4ZeTF7K873lWo").build()
 
     app.add_handler(CommandHandler("start", start))
     app.add_handler(CommandHandler("approve", approve))
